@@ -20,6 +20,34 @@ This repository contains code and resources for COVID-19 detection using deep le
 - `cnn_label_encoder.joblib`: Label encoder for CNN model
 - `resnet50_label_encoder.joblib`: Label encoder for ResNet-50 model
 
+# Installation
+
+## Step 1: Install PyTorch with CUDA
+
+First, install PyTorch with CUDA support. Choose the command based on your CUDA version:
+
+**For CUDA 11.8:**
+```bash
+pip install torch==2.1.2 torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cu118
+```
+
+**For CUDA 12.1:**
+```bash
+pip install torch==2.1.2 torchvision==0.16.2 --index-url https://download.pytorch.org/whl/cu121
+```
+
+Or visit [PyTorch's official website](https://pytorch.org/get-started/locally/) for the latest installation command matching your system.
+
+## Step 2: Install Other Dependencies
+
+Install the remaining dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+**Note:** If you already have PyTorch with CUDA installed, you can skip Step 1 and proceed directly to Step 2.
+
 # Usage
 
 ## Running the Web Application
